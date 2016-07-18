@@ -1,1 +1,15 @@
-Welcome to the ZCP-A3-Exile wiki!
+#ZCP for Exile wiki
+
+### Zupa's Capture Points
+> Last version: 3.0  
+> Last update: 18 - 07 - 2016
+
+##Table of content
+
+1. Description
+2. Installation
+3. Battleye
+4. Customisation
+5. Changelog
+
+##Credits
