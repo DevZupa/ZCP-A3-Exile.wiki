@@ -1,8 +1,8 @@
 #ZCP Bases
 
-1. Included bases
-2. Third party bases
-3. Add a new base
+1. [Included bases](#included-bases)
+2. [Third party bases](#third-party-bases)
+3. [Add a new base](#add-a-new-base)
 
 ##Included bases
 
