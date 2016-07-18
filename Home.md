@@ -7,13 +7,14 @@
 
 ##Table of content
 
-1. Description
+1. [Description](Description)
 2. [Installation](Installation)
 3. [Battleye](Battleye)
-4. Configuration
+4. [Configuration](Configuration)
 5. [Bases](Bases)
 6. [Changelog](Changelog)
-7. Updating
+7. [Updating](Updating)
+8. [Contributing](Contributing)
 
 ##Previous releases
 
