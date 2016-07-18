@@ -9,7 +9,7 @@
 
 1. Description
 2. Installation
-3. Battleye
+3. [Battleye](Battleye)
 4. Customisation
 5. Bases
 6. [Changelog](Changelog)
