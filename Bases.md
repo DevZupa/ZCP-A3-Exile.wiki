@@ -4,7 +4,11 @@
 2. Third party bases
 3. Add a new base
 
-##Inculded bases
+##Included bases
+
+> **Name:** Base1  
+> **Author:** Zupa  
+> **Pictures:** [http://i.imgur.com/118ktWq.jpg](http://i.imgur.com/118ktWq.jpg)  
 
 ##Third party bases
 
