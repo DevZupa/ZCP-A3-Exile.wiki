@@ -1,8 +1,8 @@
 #ZCP for Exile wiki
 
 ### Zupa's Capture Points
-> Last version: 3.0  
-> Last update: 18 - 07 - 2016  
+> Latest version: 3.0  
+> Latest update: 18 - 07 - 2016  
 > [Changelog](Changelog)
 
 ##Table of content
