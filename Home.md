@@ -12,5 +12,6 @@
 4. Customisation
 5. Bases
 6. Changelog
+7. Updating
 
 ##Credits
