@@ -2,26 +2,18 @@
 
 0  -  [Download](https://github.com/DevZupa/ZCP-A3-Exile/archive/master.zip) the files. If you don't want to customise go to step 2.
  
-1  -  Configurate your server in the fn_config.sqf ( If you have a special map (eg Takistan), check the fn_start.sqf aswell for map sizing) and REPACK the PBO.  
+1  -  Configure your server in the *fn_config.sqf*. If you have a special map (eg *Takistan*), be sure to check the map info at the customisation page. ( For configuration expalanations visit the [Costimisation page](Customisation)  
 
-2  -  Place the PBO file (a3_zcp_exile.pbo) it in the @ExileServer/addon folder of your Exile server.  
+2  -  Add *zcp.sqf* to your mission folder.  
 
-3  -  Add zcp.sqf to your mission folder.  
-
-4  -  Call zcp.sqf from initPlayerLocal.sqf  
+3  -  Call *zcp.sqf* from the *initPlayerLocal.sqf* 
 ```sqf
 execVM "zcp.sqf";
 ```
 *Note: The position doesn't really matter.*  
  
-6. Add/edit the following code block to your *config.cpp*
+4  -  Add/edit the following code block to your *config.cpp*
 
-
- 
-
-6) Add some Battleeye filters defined in next set of instructions
-7) Place everything in your server and restart! DONE 
- 
 ```sqf
 class CfgNotifications
 {
@@ -83,16 +75,13 @@ class CfgNotifications
 };
 ```
 
-IF YOU USE FUMS AI
+5  -  IF and only IF you use FUMS AI framework
 
-So the config should be for FUMS:
+> *Change the fn_config.sqf file:*
+> ```sqf
+> ZCP_AI_Type = 'FUMS'; // NONE | DMS | FUMS
+> ```
 
-ZCP_AI_Type = 'FUMS'; // NONE | DMS | FUMS
-Then, in the github there is the following file:
+> Copy the content of [fumsinit.sqf](../blob/master/fums_code/fumsinit.sqf) to the [HC/FuMsnInit.sqf](https://github.com/horbin/FuMS-HC-Exile/blob/master/%40FuMS/addons/FuMS/HC/FuMsnInit.sqf) on line 11.
 
-https://github.com/DevZupa/ZCP-A3-Exile/blob/master/fums_code/fumsinit.sqf
-
-Copy the contents of that file and paste it inside the IF statement of the following file of FuMS
-https://github.com/horbin/FuMS-HC-Exile/blob/master/%40FuMS/addons/FuMS/HC/FuMsnInit.sqf
-
-On line 11 for example.
+6  -  repack the PBO file (a3_zcp_exile.pbo) and place it in the @ExileServer/addon folder of your Exile server. Do NOT forget to repack your mission pbo with the new changes!
