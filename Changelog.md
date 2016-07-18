@@ -58,7 +58,7 @@
 
 ##V1.0.2
 
-* Weigted  reward if you pick Random( percentages on whatever you want to spawn more)
+* Weighted  reward if you pick Random (percentages on whatever you want to spawn more)
 * Fixed killing people in zone would not reset the capping process correctly
 * Config variable for bases to spawn min x distance from eachother
 * Cleaned up code for notifications
