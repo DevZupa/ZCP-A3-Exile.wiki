@@ -10,7 +10,7 @@
 ```sqf
 execVM "zcp.sqf";
 ```
-*Note: The position doesn't really matter.*  
+*Note: Put this at the very end.*
  
 4  -  Add/edit the following code block to your *config.cpp* of your mission PBO 
 
