@@ -12,7 +12,7 @@ execVM "zcp.sqf";
 ```
 *Note: The position doesn't really matter.*  
  
-4  -  Add/edit the following code block to your *config.cpp*
+4  -  Add/edit the following code block to your *config.cpp* of your mission PBO 
 
 ```sqf
 class CfgNotifications
