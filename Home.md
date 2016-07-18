@@ -15,6 +15,15 @@
 6. [Changelog](Changelog)
 7. Updating
 
+##Previous releases
+
+* [V2.1](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V2.1)
+* [V2.0](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V2.0)
+* [V1.1](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V1.1)
+* [V1.0.2](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V1.0.2)
+* [V1.0.1](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V1.0.1)
+* [V1.0](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V1.0)
+
 ##Credits
 * JamieKG for Testing and XCAM Base.
 * Zombie for AlRayak testing and whining.
