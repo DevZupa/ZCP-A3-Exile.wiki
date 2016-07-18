@@ -10,7 +10,7 @@
 1. Description
 2. [Installation](Installation)
 3. [Battleye](Battleye)
-4. Customisation
+4. Configuration
 5. Bases
 6. [Changelog](Changelog)
 7. Updating
