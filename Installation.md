@@ -2,7 +2,7 @@
 
 0  -  [Download](https://github.com/DevZupa/ZCP-A3-Exile/archive/master.zip) the files. If you don't want to customise go to step 2.
  
-1  -  Configure your server in the *fn_config.sqf*. If you have a special map (eg *Takistan*), be sure to check the map info at the customisation page. ( For configuration expalanations visit the [Customisation page](Customisation)  
+1  -  Configure your server in the *fn_config.sqf*. If you have a special map (eg *Takistan*), be sure to check the map info at the customisation page. For configuration explanation visit the [Customisation page](Customisation)  
 
 2  -  Add *zcp.sqf* to your mission folder.  
 
