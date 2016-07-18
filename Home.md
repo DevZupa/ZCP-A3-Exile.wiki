@@ -16,3 +16,7 @@
 7. Updating
 
 ##Credits
+* JamieKG for Testing and XCAM Base.
+* Zombie for AlRayak testing and whining.
+* Ferry for 3 cap bases!
+* DMS (Eraser, Defent) for code usage!
