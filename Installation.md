@@ -1,6 +1,6 @@
 ##Installation instructions
 
-0  -  [Download](https://github.com/DevZupa/ZCP-A3-Exile/archive/master.zip) the files. If you don't want to customise [go to step 2](2 - )
+0  -  [Download](https://github.com/DevZupa/ZCP-A3-Exile/archive/master.zip) the files. If you don't want to customise [go to step 2](2  -  Place the PBO)
  
 1  -  Configurate your server in the fn_config.sqf ( If you have a special map (eg Takistan), check the fn_start.sqf aswell for map sizing) and REPACK the PBO.  
 
