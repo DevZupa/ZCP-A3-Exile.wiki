@@ -84,4 +84,4 @@ class CfgNotifications
 
 > Copy the content of [fumsinit.sqf](../blob/master/fums_code/fumsinit.sqf) to the [HC/FuMsnInit.sqf](https://github.com/horbin/FuMS-HC-Exile/blob/master/%40FuMS/addons/FuMS/HC/FuMsnInit.sqf) on line 11.
 
-6  -  repack the PBO file (a3_zcp_exile.pbo) and place it in the @ExileServer/addon folder of your Exile server. Do NOT forget to repack your mission pbo with the new changes!
+6  -  Repack the PBO file *a3_zcp_exile.pbo* and place it in the @ExileServer/addon folder of your Exile server. Do NOT forget to repack your mission pbo with the new changes!
