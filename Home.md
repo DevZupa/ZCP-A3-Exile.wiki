@@ -2,7 +2,8 @@
 
 ### Zupa's Capture Points
 > Last version: 3.0  
-> Last update: 18 - 07 - 2016
+> Last update: 18 - 07 - 2016  
+> 6. [Changelog](Changelog)
 
 ##Table of content
 
