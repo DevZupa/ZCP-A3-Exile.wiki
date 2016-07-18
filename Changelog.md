@@ -2,6 +2,10 @@
 
 * [NEW] AI can now have launchers. ( Look in the mission specific config )
 * [NEW] AI cleanup when mission is done after x seconds. ( Look in the mission specific config )
+* [NEW] Marker now uses the new Exile markers ( Thanks to Exile to put them in ).
+* [NEW] Option to show all messages as Exile Toasts ( Default true now ).
+* [FIXED] Changing color of the background marker.
+* [FIXED] Lonely players can now contest other lonewolfs. ( Exile puts every non group player in 1 big group )
 
 ##V2.1
 
