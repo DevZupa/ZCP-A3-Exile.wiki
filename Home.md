@@ -8,7 +8,7 @@
 ##Table of content
 
 1. Description
-2. Installation
+2. [Installation](Installation)
 3. [Battleye](Battleye)
 4. Customisation
 5. Bases
