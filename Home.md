@@ -11,7 +11,7 @@
 2. [Installation](Installation)
 3. [Battleye](Battleye)
 4. Configuration
-5. Bases
+5. [Bases](Bases)
 6. [Changelog](Changelog)
 7. Updating
 
