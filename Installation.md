@@ -8,7 +8,7 @@
 
 3  -  Call *zcp.sqf* from the *initPlayerLocal.sqf* 
 ```sqf
-execVM "zcp.sqf";
+call compile preprocessfilelinenumbers "zcp.sqf";
 ```
 *Note: Put this at the very end.*
  
