@@ -10,6 +10,7 @@
 2. Installation
 3. Battleye
 4. Customisation
-5. Changelog
+5. 3th party bases
+6. Changelog
 
 ##Credits
