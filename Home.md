@@ -28,4 +28,4 @@
 * JamieKG for Testing and XCAM Base.
 * Zombie for AlRayak testing and whining.
 * Ferry for 3 cap bases!
-* DMS (Eraser, Defent) for code usage!
+* [DMS](https://github.com/Defent/DMS_Exile) (Eraser, Defent) for code usage!
