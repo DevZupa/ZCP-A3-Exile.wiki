@@ -11,7 +11,7 @@
 3. Battleye
 4. Customisation
 5. Bases
-6. Changelog
+6. [Changelog](Changelog)
 7. Updating
 
 ##Credits
