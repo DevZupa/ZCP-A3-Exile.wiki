@@ -240,3 +240,25 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Amount of seconds to wait each time for the player count check to happen ( Exile thread ).   
 > **Values:** 300 | 600 | 900 | 1200 | ...  
+
+31.
+> ```sqf
+> ZCP_CapBases = [ 
+	["m3e_base1.sqf", 60, "m3e", 90, 60],
+	["m3e_village.sqf", 50, "m3e", 90, 50],
+	["xcam_milPoint.sqf", 50, "xcam", 90, 50],
+	["ec_audacity.sqf", 30, "EdenConverted", 90, 30],
+	["ec_bravery.sqf", 35, "EdenConverted", 90, 35],
+	["ec_courage.sqf", 25, "EdenConverted", 90, 25],
+	["ec_defiance.sqf", 20, "EdenConverted", 90, 20],
+	["ec_endurance.sqf", 20, "EdenConverted", 90, 20],
+	["ec_fortitude.sqf", 25, "EdenConverted", 90, 25],
+	["m3e_exoBase1.sqf", 30, "m3e", 90, 50],
+    ["m3e_exoBase2.sqf", 30, "m3e", 90, 50],
+    ["m3e_exoBase3.sqf", 35, "m3e", 90, 50]
+];
+> ```
+> **Description:** List of all bases in your capbases folder. They contain information needed for the mission   
+> **Values:** array of array of various data  
+> **Explanation:**: ['filename', cap radius in meter, buildeditor type, max terraingradient, open space in meter]  
+> **Buildeditors**: 'm3e' | 'EdenConverted' | 'xcam' | More added later  
