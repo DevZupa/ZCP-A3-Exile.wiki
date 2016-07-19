@@ -174,3 +174,18 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Enable or disable broadcasting a capping message with the players name. If disabled the player will be referred to as 'a player'.    
 > **Values:** true | false
+
+24.
+> ```sqf
+> ZCP_RewardWeightForRandomChoice = [
+	["Poptabs", 4],
+	["BuildBox", 3],
+	["WeaponBox", 4],
+	["SurvivalBox", 4],
+	["Vehicle", 2],
+	["SniperWeaponBox", 1],
+	["BigWeaponBox", 2]
+];
+> ```
+> **Description:** Defines the rewards that can be given if *'Random'* reward is given. The number indicaties how big the chance is for it to be chosen.      
+> **Values:** array of arrays with a string and integer [ ['rewardname', changenumber] ]
