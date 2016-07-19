@@ -203,7 +203,7 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```sqf
 > ZCP_MaxMissions = 2;    
 > ```
-> **Description:** Max amount of missions at the same time when * ZCP_MaxMissionsRelativeToPlayers = false* 
+> **Description:** Max amount of missions at the same time when * ZCP_MaxMissionsRelativeToPlayers = false*   
 > **Values:** 1 | 2 | 3 | ...
 
 27.
