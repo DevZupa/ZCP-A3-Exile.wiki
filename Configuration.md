@@ -62,3 +62,17 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Amount of seconds the server waits before starting the missions    
 > **Values:** 1 | 2 | 3 | ... 
+
+9.
+> ```sqf
+> ZCP_MinWaitTime = 120;   
+> ```
+> **Description:** Minimum Amount of seconds the server waits before REspawning the mission    
+> **Values:** 1 | 2 | 3 | ... 
+
+10.
+> ```sqf
+> ZCP_MaxWaitTime = 120;   
+> ```
+> **Description:** Maximum amount of seconds the server adds to the ZCP_MinWaitTime before REspawning the mission. The actual number added to it is a random number between 0 and the number your provided.    
+> **Values:** 1 | 2 | 3 | ... 
