@@ -1,6 +1,6 @@
 ##Installation instructions
 
-0  -  [Download](https://github.com/DevZupa/ZCP-A3-Exile/archive/master.zip) the files. If you don't want to customise go to step 2. IF you don't want to configure anything. Just drop [a3_zcp_exile.pbo](https://github.com/DevZupa/ZCP-A3-Exile/tree/master/server_addon_pbo)in the *@ExileServer/addons* folder
+0  -  [Download](https://github.com/DevZupa/ZCP-A3-Exile/archive/master.zip) the files. IF you don't want to configure anything. Just drop [a3_zcp_exile.pbo](https://github.com/DevZupa/ZCP-A3-Exile/tree/master/server_addon_pbo)in the *@ExileServer/addons* folder
  
 1  -  Configure your server in the *fn_config.sqf*. If you have a special map (eg *Takistan*), be sure to check the map info at the customisation page. For configuration explanation visit the [Configuration page](Configuration)  
 
