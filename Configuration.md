@@ -1,5 +1,8 @@
 Under construction
 
+*[Global configs](#config-file)
+*[Mission configs](#mission-config)
+
 ##Config file
 
 Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_code/a3_zcp_exile/fn_config.sqf)
@@ -370,3 +373,5 @@ ZCP_DistanceFromBaseObjects = 100;
 > **Description:** Modname. Just leave it as it is...  
 
 **DO NOT EDIT ANYTHING AFTER THIS**
+
+##Mission config
