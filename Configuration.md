@@ -76,3 +76,17 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Maximum amount of seconds the server adds to the ZCP_MinWaitTime before REspawning the mission. The actual number added to it is a random number between 0 and the number your provided.    
 > **Values:** 1 | 2 | 3 | ... 
+
+11.
+> ```sqf
+> ZCP_BaseCleanupDelay = 180;   
+> ```
+> **Description:** Amount of seconds to wait after a mission to cleanup the base.    
+> **Values:** 1 | 2 | 3 | ... 
+
+12.
+> ```sqf
+> ZCP_RewardRelativeToPlayersOnline = true;  
+> ```
+> **Description:** Option to have poptabs rewards to be calculated depending on the amount of people online.    
+> **Values:** true | false
