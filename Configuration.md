@@ -438,7 +438,7 @@ ZCP_DistanceFromBaseObjects = 100;
 > ```sqf
 > [[10000,10000,0],[10000,10000,0]]
 > ```
-> Or you can define the list earlier on first: 
+> **OR** you can define the list earlier on first: 
 > ```sqf
 > private _locationList = [[10000,10000,0],[10000,10000,0]];
 > ```
