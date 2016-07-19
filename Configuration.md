@@ -198,3 +198,24 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** List of possible mission scenarios.  
 > **Values:** Has its own section to clarify.
+
+26.
+> ```sqf
+> ZCP_MaxMissions = 2;    
+> ```
+> **Description:** Max amount of missions at the same time when * ZCP_MaxMissionsRelativeToPlayers = false* 
+> **Values:** 1 | 2 | 3 | ...
+
+27.
+> ```sqf
+> ZCP_Minimum_Online_Players = 0;    
+> ```
+> **Description:** Minimum players to be only before the missions start spawning. 
+> **Values:** 0 |1 | 2 | 3 | ...
+
+28.
+> ```sqf
+> ZCP_MaxMissionsRelativeToPlayers = true;    
+> ```
+> **Description:** Enable or disable the option to have the amount of cappoints to be relative to the amount of players online.
+> **Values:** true | false
