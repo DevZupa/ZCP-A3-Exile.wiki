@@ -1,7 +1,7 @@
 Under construction
 
-*[Global configs](#config-file)
-*[Mission configs](#mission-config)
+* [Global configs](#config-file)  
+* [Mission configs](#mission-config)  
 
 ##Config file
 
