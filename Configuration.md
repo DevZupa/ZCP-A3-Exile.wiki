@@ -298,3 +298,15 @@ ZCP_WeaponBox = "I_CargoNet_01_ammo_F";
 > ```
 > **Description:** Object classes of the boxes where the rewards will be dropped in.  
 > **Values:** Any object with an inventory but be aware of the size and anti-hack.  
+
+36.
+> ```sqf
+ZCP_DistanceBetweenMissions = 500;
+ZCP_SpawnZoneDistance = 500;
+ZCP_TradeZoneDistance = 500;
+ZCP_DistanceFromWater = 100;
+ZCP_DistanceFromPlayers = 200;
+ZCP_DistanceFromBaseObjects = 100;  
+> ```
+> **Description:** Distance in meter that a base needs to spawn from.  
+> **Values:** Any number above 0
