@@ -22,5 +22,5 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 > ```sqf
 > ZCP_useOldMessages = false;  
 > ```
-> **Description:** Use the exile toasts (false) or the old notifications (true).
+> **Description:** Use the exile toasts (false) or the old notifications (true).  
 > **Values:** false | true
