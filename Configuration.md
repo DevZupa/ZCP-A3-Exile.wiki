@@ -427,4 +427,25 @@ ZCP_DistanceFromBaseObjects = 100;
 >         1  // Maximum amount of launchers for Wave AI (22)
 > 	]
 > ```
-> **Description:** test
+> **Description:** Mission entity. These defines the mission it's configurations.   
+> 
+> 1 - Cappoint name: Used in messages and on the map.
+> ```sqf
+> "ZCP Alpha",
+> ```
+>
+> 2 - Location: list/array of static locations. This is only used if entry 7 is **true**
+> ```sqf
+> [[10000,10000,0],[10000,10000,0]]
+> ```
+> Or you can define the list earlier on first: 
+> ```sqf
+> private _locationList = [[10000,10000,0],[10000,10000,0]];
+> ```
+> And then use it like this
+> ```sqf
+> "ZCP Alpha", // Added to show the location of the var
+> _locationList,
+> ["Random","Random","Reputation"], // Added to show the location of the var
+> ```
+>
