@@ -27,10 +27,17 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 
 4.
 > ```sqf
-> ZCP_DMS_ExileToasts_Title_Size		= 22; // Size for Client Exile Toasts  mission titles.
-ZCP_DMS_ExileToasts_Title_Font			= "puristaMedium"; // Font for Client Exile Toasts  mission titles.
-ZCP_DMS_ExileToasts_Message_Color		= "#FFFFFF"; // Exile Toasts color for "ExileToast" client notification type.
-ZCP_DMS_ExileToasts_Message_Size		= 19; // Exile Toasts size for "ExileToast" client notification type.
-ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight"; // Exile Toasts font for "ExileToast" client notification type.
+> ZCP_DMS_ExileToasts_Title_Size		  = 22; 
+ZCP_DMS_ExileToasts_Title_Font			= "puristaMedium"; 
+ZCP_DMS_ExileToasts_Message_Color		= "#FFFFFF";
+ZCP_DMS_ExileToasts_Message_Size		= 19;
+ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Configurations for displaying exile toast messags. Only edit this if you know what you are doing.   
+
+5.
+> ```sqf
+> ZCP_AI_useLaunchersChance = 25; 
+> ```
+> **Description:** Maximum percentage chance of spawning a launcher on an AI soldier. This puts limitations on mission specific settings. ( 25 = 25% )  
+> **Values:** 0 | 1 | ... | 99 | 100
