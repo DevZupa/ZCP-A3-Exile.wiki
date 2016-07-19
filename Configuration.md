@@ -258,7 +258,19 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
     ["m3e_exoBase3.sqf", 35, "m3e", 90, 50]
 ];
 > ```
-> **Description:** List of all bases in your capbases folder. They contain information needed for the mission   
+> **Description:** List of all bases in your capbases folder. They contain information needed for the mission.   
 > **Values:** array of array of various data  
 > **Explanation:**: ['filename', cap radius in meter, buildeditor type, max terraingradient, open space in meter]  
 > **Buildeditors**: 'm3e' | 'EdenConverted' | 'xcam' | More added later  
+
+32.
+> ```sqf
+> ZCP_Blacklist = [ // [ [x,y,z], radius ];
+	[[23644,18397,0] , 1200], // altis saltlake
+	[[-999,-999,0] , 500],
+	[[-999,-999,0] , 500]
+];    
+> ```
+> **Description:** List of blacklisted locations where cappoints can not spawn.   
+> **Values:** [[x,y,z], radius in meter ]  
+
