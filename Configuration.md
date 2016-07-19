@@ -74,7 +74,7 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```sqf
 > ZCP_MaxWaitTime = 120;   
 > ```
-> **Description:** Maximum amount of seconds the server adds to the ZCP_MinWaitTime before REspawning the mission. The actual number added to it is a random number between 0 and the number your provided.    
+> **Description:** Maximum amount of seconds the server adds to the *ZCP_MinWaitTime* before REspawning the mission. The actual number added to it is a random number between 0 and the number your provided.    
 > **Values:** 1 | 2 | 3 | ... 
 
 11.
@@ -90,3 +90,10 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Option to have poptabs rewards to be calculated depending on the amount of people online.    
 > **Values:** true | false
+
+13.
+> ```sqf
+> ZCP_PoptabReward = 25;  
+> ```
+> **Description:** Amount of poptabs added to the *ZCP_MinPoptabReward* per player online.   
+> **Values:** 0 | 1 | 2 | ...
