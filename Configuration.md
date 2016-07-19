@@ -111,3 +111,24 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Amount of reputation (respect) added to the * ZCP_MinReputationReward* per player online.   
 > **Values:** 0 | 1 | 2 | ...
+
+16.
+> ```sqf
+> ZCP_MinReputationReward = 1000;  
+> ```
+> **Description:** Amount of reputation (respect) given as reward to the capper IF the reputation reward is linked to the mission.   
+> **Values:** 0 | 1 | 2 | ...
+
+17.
+> ```sqf
+> ZCP_ReputationRewardForGroup = 500;  
+> ```
+> **Description:** Amount of reputation (respect) given as reward to each group member in * ZCP_CONFIG_GroupDistanceForRespect* meter distance of the cappper if the reputation reward is linked to the mission   
+> **Values:** 0 | 1 | 2 | ...
+
+18.
+> ```sqf
+> ZCP_CONFIG_GroupDistanceForRespect = 200;  
+> ```
+> **Description:** Amount of meters group members need to be in to receive reputation as reward if the reputation reward is linked to the mission   
+> **Values:** 1 | 2 | ...
