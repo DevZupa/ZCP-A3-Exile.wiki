@@ -97,3 +97,17 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Amount of poptabs added to the *ZCP_MinPoptabReward* per player online.   
 > **Values:** 0 | 1 | 2 | ...
+
+14.
+> ```sqf
+> ZCP_MinPoptabReward = 1000;  
+> ```
+> **Description:** Amount of poptabs given as reward to the capper IF the poptab reward is linked to the mission.   
+> **Values:** 0 | 1 | 2 | ...
+
+15.
+> ```sqf
+> ZCP_ReputationReward = 25;  
+> ```
+> **Description:** Amount of reputation (respect) added to the * ZCP_MinReputationReward* per player online.   
+> **Values:** 0 | 1 | 2 | ...
