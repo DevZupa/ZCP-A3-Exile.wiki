@@ -1,6 +1,6 @@
 #ZCP for Exile wiki
 
-https://img.shields.io/badge/Arma-1.62-blue.svg 
+![Arma 1.62](https://img.shields.io/badge/Arma-1.62-blue.svg) ![Exile 1.0.0 Potato](https://img.shields.io/badge/Exile-1.0.0%20Potato-red.svg) ![ZCP Build](https://img.shields.io/badge/build-passing-brightgreen.svg) 
 
 ### Zupa's Capture Points
 > Latest version: 3.0  
