@@ -48,3 +48,10 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Amount of seconds after the mission to kill ( cleanup ) the leftover AI soldiers. -1 to disable this feature.  
 > **Values:** -1 | 1 | 2 | 3 | ...  
+
+7.
+> ```sqf
+> ZCP_MessagePlayersBeforeWaves = true;  
+> ```
+> **Description:** Send or do not send message to player when an AI wave attacks the point he is capping.    
+> **Values:** true | false  
