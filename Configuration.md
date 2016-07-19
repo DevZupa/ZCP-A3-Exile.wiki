@@ -24,3 +24,13 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 > ```
 > **Description:** Use the exile toasts (false) or the old notifications (true).  
 > **Values:** false | true
+
+4.
+> ```sqf
+> ZCP_DMS_ExileToasts_Title_Size			= 22; // Size for Client Exile Toasts  mission titles.
+ZCP_DMS_ExileToasts_Title_Font			= "puristaMedium"; // Font for Client Exile Toasts  mission titles.
+ZCP_DMS_ExileToasts_Message_Color		= "#FFFFFF"; // Exile Toasts color for "ExileToast" client notification type.
+ZCP_DMS_ExileToasts_Message_Size		= 19; // Exile Toasts size for "ExileToast" client notification type.
+ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight"; // Exile Toasts font for "ExileToast" client notification type.
+> ```
+> **Description:** Configurations for displaying exile toast messags. Only edit this if you know what you are doing.   
