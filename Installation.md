@@ -4,8 +4,14 @@
  
 1  -  Configure your server in the *fn_config.sqf*. If you have a special map (eg *Takistan*), be sure to check the map info at the customisation page. For configuration explanation visit the [Configuration page](Configuration)  
 
-
 2  - Decide if you want the messages to popup as Exile messages. If you do, skip step 3 & 4. If you want the old notifications, execute 3 & 4.
+
+3.
+> ```sqf
+> ZCP_useOldMessages = false;  
+> ```
+> **Description:** Use the exile toasts (false) or the old notifications (true).  
+> **Values:** false | true
 
 3  - Add *[zcp.sqf](https://github.com/DevZupa/ZCP-A3-Exile/tree/master/mission_code)* to your mission folder AND Call *zcp.sqf* from the *initPlayerLocal.sqf* 
 ```sqf
