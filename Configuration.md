@@ -429,13 +429,13 @@ ZCP_DistanceFromBaseObjects = 100;
  ```
  **Description:** Mission entity. These defines the mission it's configurations.   
  
- 1. 
+1. 
 >  Cappoint name: Used in messages and on the map.
 >  ```sqf
 >  "ZCP Alpha",
->  ```
+>  ```  
 
- 2.
+2.
 >  Location: list/array of static locations. This is only used if entry 7 is **true**
 >  ```sqf
 >  [[10000,10000,0],[10000,10000,0]],
@@ -449,15 +449,15 @@ ZCP_DistanceFromBaseObjects = 100;
 >  "ZCP Alpha", // Added to show the location of the var
 >  _locationList,
 >  ["Random","Random","Reputation"], // Added to show the location of the var
->  ```
+>  ```  
 
- 3. 
+3. 
 >  Rewards: List of rewards to give with this cappoint
 >  ```sqf
 >  ["Random","Random","Reputation"],
 >  ```
 >  **Possible rewards:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox' 
->  'Random' will trigger a random selection from the *ZCP_RewardWeightForRandomChoice* list.
+>  'Random' will trigger a random selection from the *ZCP_RewardWeightForRandomChoice* list.  
 
 
 
