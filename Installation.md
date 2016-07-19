@@ -6,7 +6,6 @@
 
 2  - Decide if you want the messages to popup as Exile messages. If you do, skip step 3 & 4. If you want the old notifications, execute 3 & 4.
 
-3.
 > ```sqf
 > ZCP_useOldMessages = false;  
 > ```
