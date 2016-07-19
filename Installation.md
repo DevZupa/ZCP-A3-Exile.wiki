@@ -7,7 +7,7 @@
 
 2  - Decide if you want the messages to popup as Exile messages. If you do, skip step 3 & 4. If you want the old notifications, execute 3 & 4.
 
-3  - Add *zcp.sqf* to your mission folder AND Call *zcp.sqf* from the *initPlayerLocal.sqf* 
+3  - Add *[zcp.sqf](https://github.com/DevZupa/ZCP-A3-Exile/tree/master/mission_code)* to your mission folder AND Call *zcp.sqf* from the *initPlayerLocal.sqf* 
 ```sqf
 call compile preprocessfilelinenumbers "zcp.sqf";
 ```
