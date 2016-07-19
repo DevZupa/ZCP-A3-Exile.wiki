@@ -189,14 +189,14 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Defines the rewards that can be given if *'Random'* reward is given. The number indicaties how big the chance is for it to be chosen.      
 > **Values:** array of arrays with a string and integer [ ['reward_name', chance_number] ]
-> **Possible string vallues:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox' 
+> **Possible string vallues:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox'   
 > **Note:** Extra rewards can be made and added here (Handled later).
 
 25.
 > ```sqf
 > ZCP_CapPoints = [];    
 > ```
-> **Description:** List of possible mission scenarios.  
+> **Description:** List of possible mission scenarios.    
 > **Values:** Has its own section to clarify.
 
 26.
@@ -210,12 +210,12 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```sqf
 > ZCP_Minimum_Online_Players = 0;    
 > ```
-> **Description:** Minimum players to be only before the missions start spawning. 
+> **Description:** Minimum players to be only before the missions start spawning.   
 > **Values:** 0 |1 | 2 | 3 | ...
 
 28.
 > ```sqf
 > ZCP_MaxMissionsRelativeToPlayers = true;    
 > ```
-> **Description:** Enable or disable the option to have the amount of cappoints to be relative to the amount of players online.
+> **Description:** Enable or disable the option to have the amount of cappoints to be relative to the amount of players online.  
 > **Values:** true | false
