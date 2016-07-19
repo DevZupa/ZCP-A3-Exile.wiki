@@ -29,7 +29,7 @@
 * [V1.0](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V1.0)
 
 ##Credits
-* Eraser for code and info.
+* [Eraser](https://github.com/eraser1) for code and info.
 * JamieKG for Testing and XCAM Base.
 * Zombie for AlRayak testing and whining.
 * Ferry for 3 cap bases.
