@@ -11,5 +11,5 @@ Under construction
 > ```sqf
 > ZCP_AI_Type = 'DMS';
 > ```
-> **Description:** Option to define if you want AI and what system you use for it.
+> **Description:** Option to define if you want AI and what system you use for it.  
 > **Values:** 'DMS' | 'FUMS' | 'NONE'
