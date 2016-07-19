@@ -188,4 +188,4 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 ];
 > ```
 > **Description:** Defines the rewards that can be given if *'Random'* reward is given. The number indicaties how big the chance is for it to be chosen.      
-> **Values:** array of arrays with a string and integer [ ['rewardname', changenumber] ]
+> **Values:** array of arrays with a string and integer [ ['reward_name', chance_number] ]
