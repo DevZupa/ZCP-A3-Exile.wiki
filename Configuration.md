@@ -219,3 +219,17 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Enable or disable the option to have the amount of cappoints to be relative to the amount of players online.  
 > **Values:** true | false
+
+29.
+> ```sqf
+> ZCP_RelativeMaxMissions = [
+    //[ min players,  amount of cappoints],
+    [5, 1],
+    [15, 2],
+    [40, 3],
+    [65, 4]
+];    
+> ```
+> **Description:** List of rules for amount of players to be online and amounts of cappoints to spawn. Only active if *ZCP_MaxMissionsRelativeToPlayers = true*.  
+> **Values:** array of arrays of 2 integers. [ [players, cappoints] ]  
+> **Explanation:** When player count reaches 5 players max cappoints are 1 ( before that 0 ). When player count reaches 15, the max cappoints is changed to 2. And so on
