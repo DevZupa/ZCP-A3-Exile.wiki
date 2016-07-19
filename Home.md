@@ -1,5 +1,7 @@
 #ZCP for Exile wiki
 
+https://img.shields.io/badge/Arma-1.62-blue.svg 
+
 ### Zupa's Capture Points
 > Latest version: 3.0  
 > Latest update: 18 - 07 - 2016  
