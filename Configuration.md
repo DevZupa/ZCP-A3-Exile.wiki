@@ -1,5 +1,9 @@
 Under construction
 
+##Configuration
+
+Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_code/a3_zcp_exile/fn_config.sqf)
+
 1.
 > ```sqf
 > ZCP_dev = false;
