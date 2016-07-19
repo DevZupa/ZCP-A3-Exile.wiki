@@ -17,6 +17,7 @@
 6. [Changelog](Changelog)
 7. [Updating](Updating)
 8. [Contributing](Contributing)
+9. [License](https://github.com/DevZupa/ZCP-A3-Exile/blob/master/license.txt)
 
 ##Previous releases
 
