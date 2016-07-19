@@ -200,7 +200,7 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ZCP_CapPoints = [];    
 > ```
 > **Description:** List of possible mission scenarios.    
-> **Values:** Has its own section to clarify.
+> **Values:** [Mission configs](#mission-config)  
 
 26.
 > ```sqf
