@@ -233,3 +233,10 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > **Description:** List of rules for amount of players to be online and amounts of cappoints to spawn. Only active if *ZCP_MaxMissionsRelativeToPlayers = true*.  
 > **Values:** array of arrays of 2 integers. [ [players, cappoints] ]  
 > **Explanation:** When player count reaches 5 players max cappoints are 1 ( before that 0 ). When player count reaches 15, the max cappoints is changed to 2. And so on
+
+30.
+> ```sqf
+> ZCP_SecondsCheckPlayers = 600;    
+> ```
+> **Description:** Amount of seconds to wait each time for the player count check to happen ( Exile thread ).   
+> **Values:** 300 | 600 | 900 | 1200 | ...  
