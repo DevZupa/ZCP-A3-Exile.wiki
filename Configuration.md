@@ -55,3 +55,10 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Send or do not send message to player when an AI wave attacks the point he is capping.    
 > **Values:** true | false  
+
+8.
+> ```sqf
+> ZCP_ServerStartWaitTime = 120;  
+> ```
+> **Description:** Amount of seconds the server waits before starting the missions    
+> **Values:** 1 | 2 | 3 | ... 
