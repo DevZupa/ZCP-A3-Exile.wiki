@@ -14,6 +14,12 @@ Under construction
 > **Pictures:** [Imgur](http://i.imgur.com/118ktWq.jpg)  
 > **Link:** [m3e_base1.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_base1.sqf)
 
+1.
+> **Name:** Village
+> **Author:** Zupa  
+> **Pictures:** [Imgur](http://i.imgur.com/gTFVHce.jpg)  
+> **Link:** [m3e_village.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_village.sqf)
+
 2.
 > **Name:** Audacity   
 > **Author:** Arma 3  
@@ -49,6 +55,21 @@ Under construction
 > **Author:** Arma 3  
 > **Pictures:** [Imgur](http://i.imgur.com/DIKjOoz.jpg)  
 > **Link:** [ec_fortitude.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/ec_fortitude.sqf)
+
+7.
+> **Name:** eXoBase1  
+> **Author:** Ferry     
+> **Link:** [m3e_exoBase1.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_exoBase1.sqf)  
+
+7.
+> **Name:** eXoBase2  
+> **Author:** Ferry     
+> **Link:** [m3e_exoBase2.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_exoBase2.sqf) 
+
+7.
+> **Name:** eXoBase3  
+> **Author:** Ferry     
+> **Link:** [m3e_exoBase3.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_exoBase3.sqf) 
 
 ##Third party bases
 
