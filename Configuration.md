@@ -274,3 +274,27 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > **Description:** List of blacklisted locations where cappoints can not spawn.   
 > **Values:** [[x,y,z], radius in meter ]  
 
+33.
+> ```sqf
+> ZCP_createVirtualCircle = true;     
+> ```
+> **Description:** Enable or disable the creation of a visual circle on the ground that changes color when capping or contesting.   
+> **Values:** true | false    
+
+34.
+> ```sqf
+> ZCP_circleNeutralColor = "#(rgb,8,8,3)color(0,1,0,1)"; // green
+> ZCP_circleCappingColor = "#(rgb,8,8,3)color(0,0,1,1)"; // blue
+> ZCP_circleContestedColor = "#(rgb,8,8,3)color(1,0,0,1)"; // red    
+> ```
+> **Description:** Colors for the circle on the ground.    
+> **Values:** https://community.bistudio.com/wiki/Procedural_Textures    
+
+35.
+> ```sqf
+ZCP_SurvivalBox = "O_supplyCrate_F";
+ZCP_BuildingBox = "O_CargoNet_01_ammo_F";
+ZCP_WeaponBox = "I_CargoNet_01_ammo_F";   
+> ```
+> **Description:** Object classes of the boxes where the rewards will be dropped in.  
+> **Values:** Any object with an inventory but be aware of the size and anti-hack.  
