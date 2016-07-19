@@ -1,6 +1,6 @@
 Under construction
 
-##Configuration
+##Config file
 
 Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_code/a3_zcp_exile/fn_config.sqf)
 
