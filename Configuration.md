@@ -41,3 +41,10 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```
 > **Description:** Maximum percentage chance of spawning a launcher on an AI soldier. This puts limitations on mission specific settings. ( 25 = 25% )  
 > **Values:** 0 | 1 | ... | 99 | 100
+
+6.
+> ```sqf
+> ZCP_AI_killAIAfterMissionCompletionTimer = 60; 
+> ```
+> **Description:** Amount of seconds after the mission to kill ( cleanup ) the leftover AI soldiers. -1 to disable this feature.  
+> **Values:** -1 | 1 | 2 | 3 | ...  
