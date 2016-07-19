@@ -191,7 +191,7 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 ];
 > ```
 > **Description:** Defines the rewards that can be given if *'Random'* reward is given. The number indicaties how big the chance is for it to be chosen.      
-> **Values:** array of arrays with a string and integer [ ['reward_name', chance_number] ]
+> **Values:** array of arrays with a string and integer [ ['reward_name', chance_number] ]  
 > **Possible string vallues:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox'   
 > **Note:** Extra rewards can be made and added here (Handled later).
 
@@ -436,7 +436,7 @@ ZCP_DistanceFromBaseObjects = 100;
 >
 > 2 - Location: list/array of static locations. This is only used if entry 7 is **true**
 > ```sqf
-> [[10000,10000,0],[10000,10000,0]]
+> [[10000,10000,0],[10000,10000,0]],
 > ```
 > **OR** you can define the list earlier on first: 
 > ```sqf
@@ -448,4 +448,13 @@ ZCP_DistanceFromBaseObjects = 100;
 > _locationList,
 > ["Random","Random","Reputation"], // Added to show the location of the var
 > ```
+>
+> 3 - Rewards: List of rewards to give with this cappoint
+> ```sqf
+> ["Random","Random","Reputation"],
+> ```
+> **Possible rewards:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox'  
+> 
+>
+>
 >
