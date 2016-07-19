@@ -191,3 +191,10 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > **Values:** array of arrays with a string and integer [ ['reward_name', chance_number] ]
 > **Possible string vallues:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox' 
 > **Note:** Extra rewards can be made and added here (Handled later).
+
+25.
+> ```sqf
+> ZCP_CapPoints = [];    
+> ```
+> **Description:** List of possible mission scenarios.  
+> **Values:** Has its own section to clarify.
