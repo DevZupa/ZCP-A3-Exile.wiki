@@ -14,66 +14,66 @@ Under construction
 > **Pictures:** [Imgur](http://i.imgur.com/118ktWq.jpg)  
 > **Link:** [m3e_base1.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_base1.sqf)
 
-1.
+2.
 > **Name:** Village
 > **Author:** Zupa  
 > **Pictures:** [Imgur](http://i.imgur.com/gTFVHce.jpg)  
 > **Link:** [m3e_village.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_village.sqf)
 
-2.
+3.
 > **Name:** Audacity   
 > **Author:** Arma 3  
 > **Pictures:** [Imgur](http://i.imgur.com/DIKjOoz.jpg)  
 > **Link:** [ec_audacity.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/ec_audacity.sqf)
 
-3.
+4.
 > **Name:** Bravery   
 > **Author:** Arma 3   
 > **Pictures:** [Imgur](http://i.imgur.com/DIKjOoz.jpg)  
 > **Link:** [ec_bravery.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/ec_bravery.sqf)
 
-4.
+5.
 > **Name:** Courage   
 > **Author:** Arma 3  
 > **Pictures:** [Imgur](http://i.imgur.com/DIKjOoz.jpg)  
 > **Link:** [ec_courage.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/ec_courage.sqf)
 
-5.
+6.
 > **Name:** Defiance  
 > **Author:** Arma 3  
 > **Pictures:** [Imgur](http://i.imgur.com/DIKjOoz.jpg)  
 > **Link:** [ec_defiance.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/ec_defiance.sqf)
 
-6.
+7.
 > **Name:** Endurance  
 > **Author:** Arma 3  
 > **Pictures:** [Imgur](http://i.imgur.com/DIKjOoz.jpg)  
 > **Link:** [ec_endurance.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/ec_endurance.sqf)
 
-7.
+8.
 > **Name:** Fortitude    
 > **Author:** Arma 3  
 > **Pictures:** [Imgur](http://i.imgur.com/DIKjOoz.jpg)  
 > **Link:** [ec_fortitude.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/ec_fortitude.sqf)
 
-7.
+9.
 > **Name:** eXoBase1  
 > **Author:** Ferry     
 > **Link:** [m3e_exoBase1.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_exoBase1.sqf)  
 
-7.
+10.
 > **Name:** eXoBase2  
 > **Author:** Ferry     
 > **Link:** [m3e_exoBase2.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_exoBase2.sqf) 
 
-7.
+11.
 > **Name:** eXoBase3  
 > **Author:** Ferry     
 > **Link:** [m3e_exoBase3.sqf](../blob/master/server_addon_code/a3_zcp_exile/capbases/m3e_exoBase3.sqf) 
 
 ##Third party bases
 
-1.
+12.
 > **Name:** Base2   
 > **Author:** bFe   
 > **Editor:** m3e   
