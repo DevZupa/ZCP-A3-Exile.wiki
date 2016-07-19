@@ -1,6 +1,6 @@
 ##Installation instructions
 
-0  -  [Download](https://github.com/DevZupa/ZCP-A3-Exile/archive/master.zip) the files. If you don't want to customise go to step 2.
+0  -  [Download](https://github.com/DevZupa/ZCP-A3-Exile/archive/master.zip) the files. If you don't want to customise go to step 2. IF you don't want to configure anything. Just drop [a3_zcp_exile.pbo](https://github.com/DevZupa/ZCP-A3-Exile/tree/master/server_addon_pbo)in the *@ExileServer/addons* folder
  
 1  -  Configure your server in the *fn_config.sqf*. If you have a special map (eg *Takistan*), be sure to check the map info at the customisation page. For configuration explanation visit the [Configuration page](Configuration)  
 
@@ -85,4 +85,4 @@ class CfgNotifications
 
 > Copy the content of [fumsinit.sqf](../blob/master/fums_code/fumsinit.sqf) to the [HC/FuMsnInit.sqf](https://github.com/horbin/FuMS-HC-Exile/blob/master/%40FuMS/addons/FuMS/HC/FuMsnInit.sqf) on line 11.
 
-6  -  Repack the PBO file *a3_zcp_exile.pbo* and place it in the @ExileServer/addon folder of your Exile server. Do NOT forget to repack your mission pbo with the new changes!
+6  -  Repack the PBO file *a3_zcp_exile.pbo* and place it in the @ExileServer/addons folder of your Exile server. Do not forget to repack your mission pbo IF you made changes.
