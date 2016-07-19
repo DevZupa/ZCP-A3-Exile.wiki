@@ -130,5 +130,47 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 > ```sqf
 > ZCP_CONFIG_GroupDistanceForRespect = 200;  
 > ```
-> **Description:** Amount of meters group members need to be in to receive reputation as reward if the reputation reward is linked to the mission   
+> **Description:** Amount of meters group members need to be in to receive reputation as reward if the reputation reward is linked to the mission.   
 > **Values:** 1 | 2 | ...
+
+19.
+> ```sqf
+> ZCP_CleanupBase = true;  
+> ```
+> **Description:** Option to enable or disable cleaning up bases after a mission is done.  
+> **Values:** true | false
+
+20.
+> ```sqf
+> ZCP_CleanupBaseWithAIBomber = true;  
+> ```
+> **Description:** Option to enable or disable base bombing as cleanup. If the value is false the base will just disappear in thin air.  
+> **Values:** true | false
+
+21.
+> ```sqf
+> ZCP_CleanupAIVehicleClasses = ['B_Plane_CAS_01_F', 'B_Plane_CAS_01_F'];  
+> ```
+> **Description:** List of classnames of airplanes that can be used as bomber plane. Randomly chosen from the list per mission.
+> **Values:** Array of strings. Only classnames of airplanes allowed.
+
+22.
+> ```sqf
+> ZCP_FlyHeight = 150;  
+> ```
+> **Description:** The height the plane will fly in meters.  
+> **Values:** 100 | 150 | 200 | ...
+
+23.
+> ```sqf
+> ZCP_BomberCanDestroyMapBuildings = false;  
+> ```
+> **Description:** Enable or disable if the bomber can damage map buildings.  
+> **Values:** false | true
+
+24.
+> ```sqf
+> ZCP_UseSpecificNamesForCappers = true;  
+> ```
+> **Description:** Enable or disable broadcasting a capping message with the players name. If disabled the player will be referred to as 'a player'.    
+> **Values:** true | false
