@@ -453,8 +453,8 @@ ZCP_DistanceFromBaseObjects = 100;
 > ```sqf
 > ["Random","Random","Reputation"],
 > ```
-> **Possible rewards:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox'  
-> 
+> **Possible rewards:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox' 
+> 'Random' will trigger a random selection from the *ZCP_RewardWeightForRandomChoice* list.
 >
 >
 >
