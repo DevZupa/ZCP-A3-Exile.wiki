@@ -310,3 +310,17 @@ ZCP_DistanceFromBaseObjects = 100;
 > ```
 > **Description:** Distance in meter that a base needs to spawn from.  
 > **Values:** Any number above 0
+
+37.
+> ```sqf
+> ZCP_DisableVehicleReward = false; 
+> ```
+> **Description:** Disable or enable the vehicle reward. Vehicles don't save yet.  
+> **Values:** false | true
+
+38.
+> ```sqf
+> ZCP_DMS_*
+> ```
+> **Description:** DMS related settings. Please refer to DMS for usage.  
+> **Values:** https://github.com/Defent/DMS_Exile
