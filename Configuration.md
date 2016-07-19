@@ -324,3 +324,49 @@ ZCP_DistanceFromBaseObjects = 100;
 > ```
 > **Description:** DMS related settings. Please refer to DMS for usage.  
 > **Values:** https://github.com/Defent/DMS_Exile
+
+39.
+> ```sqf
+> ZCP_VehicleReward = ZCP_DMS_TransportTrucks;
+> ```
+> **Description:** List of classnames of vehicles that are used for the vehicle reward.   
+> **Values:** Array of strings. ['car1','car2']  
+
+40.
+> ```sqf
+> ZCP_Translations = [ // ['original','original in your language'] the %1 %2 and so on are Variables!
+	['%1 capbase set up. Capture for %2 min!' , '%1 capbase set up. Capture for %2 min!'], // ZCP Alpha capbase set up. Capture for 10 min!
+	['%2 is capping %1. %3min left!' , '%2 is capping %1. %3min left!'], // Zupa is capping ZCP alpha, 5min left.
+	['A player' , 'A player'], // A player
+	['%1 is 50%4 captured by %2. %3min left!', '%1 is 50%4 captured by %2. %3min left!'], // ZCP Alpha is 50% captured by Zupa/A player. 2min left!
+	['%1 is almost captured by %2. 60s left!', '%1 is almost captured by %2. 60s left!'], // ZCP Alpha is almost captured by Zupa/A player. 60s left!
+	['%1 is captured. %2.', '%1 is captured. %2.'], // ZCP Alpha is captured. (%2 is on of the 2 following translations, so leave the variable there!
+	['Bombing in %1s!', 'Bombing in %1s!'], // Bombing in 600s
+	['Cleanup in %1s!', 'Cleanup in %1s!'], // Cleanup in 600s
+	['Captured point', 'Captured point'], // Captured point
+	['Reputation', 'Reputation'], // Reputation
+	['Group Reputation', 'Group Reputation'], // Group reputation
+	['Package delivered, eyes on the sky!', 'Package delivered, eyes on the sky!'], // Package delivered, eyes on the sky!
+	['Package delivered, eyes on the sky! Poptabs on bank!', 'Package delivered, eyes on the sky! Poptabs on bank!'], // Package delivered, eyes on the sky! Poptabs on bank!
+	['Capture point is contested!', 'Capture point is contested!'], // Package delivered, eyes on the sky! Poptabs on bank!
+	['Capture point is contested is no longer contested!', 'Capture point is no longer contested!'], // Capture point is contested!
+	['AI Wave incoming to retake %1.', 'AI Wave incoming to retake %1.'] // Capture point is contested!
+];
+> ```
+> **Description:** Translations list. Use this to change the text or to translate it into a different language. Only edit the right side.  
+> **Values:** ['default', 'translated']  
+
+41.
+> ```sqf
+> ZCP_VehicleReward = ZCP_DMS_TransportTrucks;
+> ```
+> **Description:** List of classnames of vehicles that are used for the vehicle reward.   
+> **Values:** Array of strings. ['car1','car2']  
+
+42.
+> ```sqf
+> ZCP_CurrentMod = "Exile";
+> ```
+> **Description:** Modname. Just leave it as it is...  
+
+**DO NOT EDIT ANYTHING AFTER THIS**
