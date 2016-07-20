@@ -581,7 +581,7 @@ ZCP_DistanceFromBaseObjects = 100;
 >  [ 
      [ Wave 1 ],
      [ Wave 2 ]
-   ]
+]
 >  ```
 >  Where the wave data would be an array:
 >  ```sqf
@@ -591,10 +591,38 @@ ZCP_DistanceFromBaseObjects = 100;
 	2, // Amount of AI groups
 	200, // distance in meter form ZCP for the ai to spawn
 	true // false -> all groups from 1 random location, true -> all groups from their own random location
-			]
+]
 >  ```
->  **Value 1: ** Percentage of the captime when the wave should start. 15 = 15% of the captime.  
->  **Value 2: ** Amount of AI soldiers in a group.    
->  **Value 3: ** Amount groups attacking the cappoint.  
->  **Value 4: ** Distance in meters from the center of the cappoint to spawn the AI Groups.  
->  **Value 5: ** Enable of disabling spawning all AI groups at random location. If false they will spawn all in 1 spot.  
+>  **Value 1:** Percentage of the captime when the wave should start. 15 = 15% of the captime.  
+>  **Value 2:** Amount of AI soldiers in a group.    
+>  **Value 3:** Amount groups attacking the cappoint.  
+>  **Value 4:** Distance in meters from the center of the cappoint to spawn the AI Groups.  
+>  **Value 5:** Enable of disabling spawning all AI groups at random location. If false they will spawn all in 1 spot.    
+
+20.   
+>  Minimum amount of launchers on the AI defenders.  
+>  ```sqf
+>  1, // Minimum amount of launchers for starting AI
+>  ```
+>  **Value:** Any number equal to or above 0
+
+21.   
+>  Maximum amount of launchers on the AI defenders.  
+>  ```sqf
+>  2, // Maximum amount of launchers for starting AI
+>  ```
+>  **Value:** Any number equal to or above 0
+
+22.   
+>  Minimum amount of launchers on the AI Waves.  
+>  ```sqf
+>  1, // Minimum amount of launchers for Waves AI
+>  ```
+>  **Value:** Any number equal to or above 0
+
+23.   
+>  Maximum amount of launchers on the AI Waves.  
+>  ```sqf
+>  2, // Maximum amount of launchers for Waves AI
+>  ```
+>  **Value:** Any number equal to or above 0
