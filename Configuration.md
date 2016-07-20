@@ -1,4 +1,4 @@
-**Big note:** If you find the random positions of the cappoints doesn't fit your map & server. Consider using a bunch of static locations. 
+**Big note:** If you think the random positions of the cappoints don't fit your map & server. Consider using a bunch of static locations. 
 
 * [Global configs](#config-file)  
 * [Mission configs](#mission-config)  
