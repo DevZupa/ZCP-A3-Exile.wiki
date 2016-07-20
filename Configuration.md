@@ -458,8 +458,19 @@ ZCP_DistanceFromBaseObjects = 100;
 >  ```sqf
 >  ["Random","Random","Reputation"],
 >  ```
->  **Possible rewards:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox' 
+>  **Possible rewards:** 'Poptabs' | 'BuildBox' | 'WeaponBox' | 'SurvivalBox' | 'Vehicle' | 'SniperWeaponBox' | 'BigWeaponBox' | 
 >  'Random' will trigger a random selection from the *ZCP_RewardWeightForRandomChoice* list.  
 
+4.   
+>  Unique variable name. This is for code usage only and is not visible for players. You shouldn't really worry about it since ZCP fixes this automatically on startup.  
+>  ```sqf
+>  "charlie",  
+>  ```
+>  **Valuess:** Any string ( eg 'zupa2' ) 
 
-
+5.   
+>  Unique index number. This is for code usage only and is not visible for players. You shouldn't really worry about it since ZCP fixes this automatically on startup.  
+>  ```sqf
+>  0,  
+>  ```
+>  **Valuess:** 0 | 1 | 2 | ...
