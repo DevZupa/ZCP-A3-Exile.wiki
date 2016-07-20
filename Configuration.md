@@ -569,8 +569,32 @@ ZCP_DistanceFromBaseObjects = 100;
 >  **Value:** Any number above or equal to 0.  
 
 18.   
->  Enable or disable AI waves attacking the cappoint when being capped. Data of these waves are defined in entry 19.   
+>  Enable or disable AI waves attacking the cappoint when being capped. Data of these waves are defined in entry 19. ( Needs DMS or FUMS )  
 >  ```sqf
 >  true, 
 >  ```
 >  **Value:** true | false
+
+19.   
+>  List of Waves to attack the cappoint if 18 is TRUE. ( Needs DMS or FUMS ).
+>  ```sqf
+>  [ 
+     [ Wave 1 ],
+     [ Wave 2 ]
+   ]
+>  ```
+>  Where the wave data would be an array:
+>  ```sqf
+[
+	15, // percentage of the cap time to start attack (50 = 50% of the total captime)
+	3, // Amount of AI units in a group
+	2, // Amount of AI groups
+	200, // distance in meter form ZCP for the ai to spawn
+	true // false -> all groups from 1 random location, true -> all groups from their own random location
+			]
+>  ```
+>  **Value 1: ** Percentage of the captime when the wave should start. 15 = 15% of the captime.  
+>  **Value 2: ** Amount of AI soldiers in a group.    
+>  **Value 3: ** Amount groups attacking the cappoint.  
+>  **Value 4: ** Distance in meters from the center of the cappoint to spawn the AI Groups.  
+>  **Value 5: ** Enable of disabling spawning all AI groups at random location. If false they will spawn all in 1 spot.  
