@@ -528,3 +528,46 @@ ZCP_DistanceFromBaseObjects = 100;
 >  300,
 >  ```
 >  **Value:** Any number above 0.   
+
+13.   
+>  Minimum amount of AI soldiers defending the cappoint. ( Needs DMS or FUMS )  
+>  ```sqf
+>  4, 
+>  ```
+>  **Value:** Any number above or equal to 0. 
+
+14.   
+>  Maximim amount of AI soldiers defending the cappoint. ( Needs DMS or FUMS )  
+>  ```sqf
+>  8, 
+>  ```
+>  **Value:** Any number above or equal to 0.  
+>  **Note:** If you want always the same amount. Make MIN and MAX number the same. Max always need to be bigger or equal to MIN.
+
+15.   
+>  Enable or disable a circle smoke screen when a mission is capped .  
+>  ```sqf
+>  true, 
+>  ```
+>  **Value:** true | false  
+
+16.   
+>  Amount of seconds to wait before the smoke screen is deployed after the mission is capped.  
+>  ```sqf
+>  0,
+>  ```
+>  **Value:** Any number above or equal to 0.  
+
+17.   
+>  Radius in meters outside the mission for the smoke screen to be. ( 0 is on the cap border, 50 = 50meters outside the cap border)  
+>  ```sqf
+>  0,
+>  ```
+>  **Value:** Any number above or equal to 0.  
+
+18.   
+>  Enable or disable AI waves attacking the cappoint when being capped. Data of these waves are defined in entry 19.   
+>  ```sqf
+>  true, 
+>  ```
+>  **Value:** true | false
