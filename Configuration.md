@@ -374,6 +374,8 @@ ZCP_DistanceFromBaseObjects = 100;
 
 **DO NOT EDIT ANYTHING AFTER THIS**
 
+
+
 ##Mission config
 
  ```sqf
@@ -427,9 +429,10 @@ ZCP_DistanceFromBaseObjects = 100;
          1  // Maximum amount of launchers for Wave AI (22)
  	]
  ```
-**Description:** Mission entity. These defines the mission it's configurations.    
+**Description:** Mission entity. These defines the mission its configurations.    
  
-**Note:** *In the actual code the index number will be 1 lower ( So number 1 has index 0 ) for the array.
+**Note:** *In the actual code the index number will be 1 lower ( So number 1 has index 0 ) for the array.*
+
 
 1.   
 >  Cappoint name: Used in messages and on the map.
