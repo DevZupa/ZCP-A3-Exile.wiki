@@ -474,3 +474,26 @@ ZCP_DistanceFromBaseObjects = 100;
 >  0,  
 >  ```
 >  **Valuess:** 0 | 1 | 2 | ...
+
+6.   
+>  Enable or disable spawning of AI defending the cappoints ( DMS or FUMS needed )  
+>  ```sqf
+>  true, 
+>  ```
+>  **Valuess:** true | false
+
+7.   
+>  Enable or disable the usage of static locations. If true it uses the locations provided in config 2. If false it randomly generate a position taking the limitations into account. 
+>  ```sqf
+>  false, 
+>  ```
+>  **Valuess:** false | true
+
+8.   
+>  Enable or disable the usage of static locations. If true it uses the locations provided in config 2. If false it randomly generate a position taking the limitations into account. 
+>  ```sqf
+>  ["ec_audacity.sqf","ec_bravery.sqf","ec_courage.sqf", "ec_defiance.sqf","ec_endurance.sqf","ec_fortitude.sqf","m3e_exoBase1.sqf","m3e_exoBase2.sqf","m3e_exoBase3.sqf"],
+>  ```
+>  **Possible Value 1:** List of basefiles -> ["ec_audacity.sqf","ec_bravery.sqf"] -> Randomly chosen from this list  
+>  **Possible Value 2:** Basefile -> "ec_audacity.sqf" -> Always this base  
+>  **Possible Value 3:** Random -> "Random" -> Randomly chosen from the * ZCP_CapBases* list.  
