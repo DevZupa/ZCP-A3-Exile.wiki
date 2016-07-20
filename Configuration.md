@@ -2,6 +2,7 @@ Under construction
 
 * [Global configs](#config-file)  
 * [Mission configs](#mission-config)  
+* [Map configs](#map-config)  
 
 ##Config file
 
@@ -626,3 +627,23 @@ ZCP_DistanceFromBaseObjects = 100;
 >  2, // Maximum amount of launchers for Waves AI
 >  ```
 >  **Value:** Any number equal to or above 0
+
+
+
+##Map config
+
+**What to do if my missions spawn of map or act funky while using non normal Arma 3 maps.**
+
+Add a case for your specific map in the [fn_startZCP.sqf](../blob/master/server_addon_code/a3_zcp_exile/fn_startZCP.sqf) file. 
+
+```sqf
+case "altis":										
+	{
+		ZCP_MapCenterPos 	= [16000,16000];
+		ZCP_MapRadius 		= 16000;
+	};
+```
+
+* Map names in lowercase
+* ZCP_MapCenterPos = [x,y] -> The coordinates of the center of the map
+* ZCP_MapRadius = radius from the center to the side of the map. Note: if there is alot of water on the side you can make this smaller.
