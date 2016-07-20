@@ -429,7 +429,7 @@ ZCP_DistanceFromBaseObjects = 100;
  ```
 **Description:** Mission entity. These defines the mission it's configurations.    
  
-
+**Note:** *In the actual code the index number will be 1 lower ( So number 1 has index 0 ) for the array.
 
 1.   
 >  Cappoint name: Used in messages and on the map.
@@ -490,10 +490,41 @@ ZCP_DistanceFromBaseObjects = 100;
 >  **Valuess:** false | true
 
 8.   
->  Enable or disable the usage of static locations. If true it uses the locations provided in config 2. If false it randomly generate a position taking the limitations into account. 
+>  Base or Bases that the mission choose from. Every time the missions start it will execute the choice again. 
 >  ```sqf
 >  ["ec_audacity.sqf","ec_bravery.sqf","ec_courage.sqf", "ec_defiance.sqf","ec_endurance.sqf","ec_fortitude.sqf","m3e_exoBase1.sqf","m3e_exoBase2.sqf","m3e_exoBase3.sqf"],
 >  ```
 >  **Possible Value 1:** List of basefiles -> ["ec_audacity.sqf","ec_bravery.sqf"] -> Randomly chosen from this list  
 >  **Possible Value 2:** Basefile -> "ec_audacity.sqf" -> Always this base  
 >  **Possible Value 3:** Random -> "Random" -> Randomly chosen from the * ZCP_CapBases* list.  
+
+9.   
+>  Capradius in meter for this specific mission 
+>  ```sqf
+>  -1, 
+>  ```
+>  **Possible Value 1:** -1 -> This will tell the code to use to Capradius of that basefile from the *ZCP_CapBases* array.  
+>  **Possible Value 2:** Any number above 0. 
+
+10.   
+>  Maximum terraingradient for the mission to spawn. This is the height difference in terrain ( google it ).
+>  ```sqf
+>  -1, 
+>  ```
+>  **Possible Value 1:** -1 -> This will tell the code to use to terraingradient of that basefile from the *ZCP_CapBases* array.   
+>  **Possible Value 2:** Any number above 0.  
+
+11.   
+>  Minimum distance from other objects for the mission to spawn.
+>  ```sqf
+>  -1, 
+>  ```
+>  **Possible Value 1:** -1 -> This will tell the code to use to distance of that basefile from the *ZCP_CapBases* array.   
+>  **Possible Value 2:** Any number above or equal to 0.   
+
+12.   
+>  Captime, amount of seconds the player needs to be ALONE with his group in the circle to win it. Timer pauses if enemies are inside.  
+>  ```sqf
+>  300,
+>  ```
+>  **Value:** Any number above 0.   
