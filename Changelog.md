@@ -2,10 +2,10 @@
 * [NEW] Config per mission to adjust AI behaviour and difficulty. Waves and Defenders separately. 
 * [NEW] Config per mission to prespawn rewards ( Crates empty inside & Vehicles locked outside ) on mission spawn. ( = No paradrop )
 * [NEW] When capper dies, the cap process is not stopped but transferred to a group member inside the cap area. 
+* [NEW] Some new safety measurements for spawning vehicles. [@Eraser1](https://github.com/eraser1)
 * [FIXED] Now only shows 1 message when wave spawns ( Instead of a spam of messages ). 
 * [FIXED] SniperWeaponBox can now be used correctly.
 * [REMOVED] Option to globally disable the vehicle reward. If you don't want vehicles, take them out of the random list. 
-*
 
 ##V3.0
 
