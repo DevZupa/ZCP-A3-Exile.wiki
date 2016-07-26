@@ -2,6 +2,10 @@ A list of the main maps there actual city names to use for the black or white li
 
 * [Tanoa](#tanoa)
 * [Altis](#altis)
+* [Stratis](#stratis)
+* [Chernarus](#chernarus)
+* [Namalsk](#namalsk)
+* [Panthera](#panthera)
 
 ##Tanoa
 
@@ -117,3 +121,25 @@ A list of the main maps there actual city names to use for the black or white li
 * Selakano
 * Molos
 
+##Stratis
+
+* Camp Rogain
+* Air Station Mike-26
+* Kamino Firing Range
+* Agia Marina
+* Camp Maxwell
+* Stratis Air Base
+* Camp Tempest
+* Girna
+
+##Chernarus
+
+##Other cities
+
+Execute the following code server or client side. It will put the names in the corresponding RPT.
+
+```sqf
+_loc = nearestLocations [position player, ["NameVillage","NameCity","NameCityCapital"], 55000];
+_all='';  { _all = _all + ',' + (text _x);}count _loc; 
+diag_log text _all;
+```
