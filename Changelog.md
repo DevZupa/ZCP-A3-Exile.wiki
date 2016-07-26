@@ -4,6 +4,7 @@
 * [NEW] When capper dies, the cap process is not stopped but transferred to a group member inside the cap area. 
 * [NEW] Some new safety measurements for spawning vehicles. [@Eraser1](https://github.com/eraser1)
 * [NEW] Now uses Exile checks for traders and spawnpoints.
+* [NEW] City mode. Transfer a city ( with or without a base file for that specific city ) into a cappoint.
 * [FIXED] Now only shows 1 message when wave spawns ( Instead of a spam of messages ). 
 * [FIXED] SniperWeaponBox can now be used correctly.
 * [YOLO] More tries to prevent AI from shooting eachother.
