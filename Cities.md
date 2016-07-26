@@ -134,6 +134,108 @@ A list of the main maps there actual city names to use for the black or white li
 
 ##Chernarus
 
+* Pogorevka
+* Sosnovka
+* Pustoshka
+* Rogovo
+* Myshkino
+* Zelenogorsk
+* Pulkovo
+* Drozhino
+* Vybor
+* Kozlovka
+* Kabanino
+* Stary Sobor
+* Bor
+* Vyshnoye
+* Nadezhdino
+* Lopatino
+* Pavlovo
+* Novy Sobor
+* Grishino
+* Komarovo
+* Mogilevka
+* Balota
+* Kamenka
+* Guglovo
+* Chernogorsk
+* Prigorodki
+* Petrovka
+* Shakhovka
+* Pusta
+* Gorka
+* Staroye
+* Gvozdno
+* Polana
+* Dubrovka
+* Dolina
+* Msta
+* Elektrozavodsk
+* Orlovets
+* Berezino
+* Kamyshovo
+* Nizhnoye
+* Krasnostav
+* Tulga
+* Khelm
+* Solnichniy
+* Olsha
+
+##Namalsk
+
+* Vorkuta
+* Vorkuta Outskirts
+* Jalovisko
+* Old Yard
+* Nemsk
+* Alakit
+* Sebjan Field Airport
+* Sebjan Chemical Factory
+* Sebjan Dam
+* Nemsk Factory
+* Sebjan
+* Old Hospital
+* Lubjansk
+* Tara Harbor
+* Tara Railway Station
+* Sebjan Warehouse
+* Sebjan Mine
+* Object A1
+* Norinsk
+* Object A2
+* Old Sawmill
+* Brensk Railway Station
+* Brensk
+
+##Panthera
+
+* Porto Pyano
+* Citta Rubina
+* Tarvisio
+* Kobarid
+* Eli
+* Maribu
+* Saval
+* Melara
+* Zalia
+* Banak
+* Borovo
+* Bazovica
+* Rontus
+* Arnoldstein
+* Arapovo
+* Bubinela
+* Vatra
+* Jesenice
+* Koroska Bela
+* Bled
+* Radovljica
+* Porto Ritmo
+* Visitor's Center
+* Diego's Farm
+* Workers Village
+* Old Village (Ruins)
+
 ##Other cities
 
 Execute the following code server or client side. It will put the names in the corresponding RPT.
