@@ -3,8 +3,8 @@
 ![Arma 1.62](https://img.shields.io/badge/Arma-1.62-blue.svg) ![Exile 1.0.0 Potato](https://img.shields.io/badge/Exile-1.0.0%20Potato-C72651.svg) ![ZCP](https://img.shields.io/badge/ZCP-3.0-009E71.svg) ![ZCP Build](https://img.shields.io/badge/build-passing-brightgreen.svg)  
 
 ### Zupa's Capture Points
-> Latest version: 3.0  
-> Latest update: 18 - 07 - 2016  
+> Latest version: 3.1  
+> Latest update: 22 - 09 - 2016  
 > [Changelog](Changelog)
 
 ##Table of content
@@ -21,6 +21,7 @@
 
 ##Previous releases
 
+* [V3.1](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V3.1)
 * [V3.0](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V3.0)
 * [V2.1](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V2.1)
 * [V2.0](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V2.0)
