@@ -31,7 +31,9 @@
 * [V1.0](https://github.com/DevZupa/ZCP-A3-Exile/releases/tag/V1.0)
 
 ##Credits
-* [Eraser](https://github.com/eraser1) for code and info.
+* Eraser for code and info.
+* canuckbrian for City locations and info.
+* Tobias for finding the main cause of the AI shooting eachother.
 * JamieKG for Testing and XCAM Base.
 * Zombie for AlRayak testing and whining.
 * Ferry for 3 cap bases.
