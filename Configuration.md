@@ -363,6 +363,8 @@ ZCP_DistanceFromBaseObjects = 100;
 
 ##Mission config
 
+These configs are located in file: `fn_mission.sqf`
+
  ```sqf
  [
  		"ZCP Alpha", // name (0)
@@ -633,6 +635,8 @@ case "altis":
 * ZCP_MapRadius = radius from the center to the side of the map. Note: if there is alot of water on the side you can make this smaller.
 
 ##Translation config
+
+These configs are located in file: `fn_translations.sqf`
 
 >```sqf
 [ // ['original','original in your language'] the %1 %2 and so on are Variables!
