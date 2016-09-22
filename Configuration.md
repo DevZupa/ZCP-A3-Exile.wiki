@@ -3,6 +3,7 @@
 * [Global configs](#config-file)  
 * [Mission configs](#mission-config)  
 * [Map configs](#map-config)  
+* [Translation configs](#translation-config)  
 
 ##Config file
 
@@ -198,9 +199,9 @@ ZCP_DMS_ExileToasts_Message_Font		= "PuristaLight";
 
 25.
 > ```sqf
-> ZCP_CapPoints = [];    
+> ZCP_CapPoints = call ZCP_fnc_missions; // old -> ZCP_CapPoints = [];
 > ```
-> **Description:** List of possible mission scenarios.    
+> **Description:** List of possible mission scenarios. In 3.1 MOVED to separate file -> fn_missions.sqf    
 > **Values:** [Mission configs](#mission-config)  
 
 26.
@@ -338,6 +339,7 @@ ZCP_DistanceFromBaseObjects = 100;
 
 40.
 > ```sqf
+> ZCP_Translations = call ZCP_fnc_translations; // In 3.1 Moved to separate file!
 > ZCP_Translations = [ // ['original','original in your language'] the %1 %2 and so on are Variables!
 	['%1 capbase set up. Capture for %2 min!' , '%1 capbase set up. Capture for %2 min!'], // ZCP Alpha capbase set up. Capture for 10 min!
 	['%2 is capping %1. %3min left!' , '%2 is capping %1. %3min left!'], // Zupa is capping ZCP alpha, 5min left.
@@ -647,3 +649,5 @@ case "altis":
 * Map names in lowercase
 * ZCP_MapCenterPos = [x,y] -> The coordinates of the center of the map
 * ZCP_MapRadius = radius from the center to the side of the map. Note: if there is alot of water on the side you can make this smaller.
+
+##Translation config
