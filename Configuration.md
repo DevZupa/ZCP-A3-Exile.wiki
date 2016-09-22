@@ -340,7 +340,7 @@ ZCP_DistanceFromBaseObjects = 100;
 40.
 > ```sqf
 > ZCP_Translations = call ZCP_fnc_translations; // In 3.1 Moved to separate file!  
-
+> ```
 > **Description:** Translations list. Use this to change the text or to translate it into a different language. Only edit the right side.  
 > **Values:** [Translation configs](#translation-config)  
 
