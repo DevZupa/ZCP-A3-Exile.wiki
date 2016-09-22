@@ -4,6 +4,7 @@
 * [Mission configs](#mission-config)  
 * [Map configs](#map-config)  
 * [Translation configs](#translation-config)  
+* [Cities configs](#cities-config)  
 
 ##Config file
 
@@ -663,3 +664,8 @@ These configs are located in file: `fn_translations.sqf`
 >```
 > **Description:** Translations list. Use this to change the text or to translate it into a different language. Only edit the right side.  
 > **Values:** ['default', 'translated']  
+
+##Cities config
+
+These configs are located in file: `fn_cities.sqf`
+
