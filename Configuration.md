@@ -748,3 +748,12 @@ These configs are located in file: `fn_translations.sqf`
 
 These configs are located in file: `fn_cities.sqf`
 
+>```sqf
+_cities = [
+     [[4500.45,2453.69,0], 100, 'Balota'],
+     [[4500.45,2453.69,0], 100, 'Balota', ['base.sqf','base2.sqf']]
+]
+> ```  
+> **Description:** List of villages/cities to choose from if a cappoint is in citymode.   
+> **Value:** [ location, capradius in meter, the name for the cappoint, (optional) list of bases that can be spawned in that city.   
+> **CityBase:** These files must be located in the `city` folder. This file must handle the spawning itself and needs to return an array with all the spawned objects ( to delete afterwards ). Examples are in the city folder!
