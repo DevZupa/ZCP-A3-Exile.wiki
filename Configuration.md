@@ -16,7 +16,7 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 > ```sqf
 > ZCP_CONFIG_TerritoryDistance = 500;  // Distance from territories. ( 0 to disable )  
 > ```
-> **Description:** Meters to allow spawning ZCP from territories  
+> **Description:** Meters to allow spawning ZCP from territories.     
 > **Values:** 0 | 1 | 2 | .. | 100 | ...
 
 2.
@@ -31,7 +31,7 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 > ```sqf
 > ZCP_dev = false;
 > ```
-> **Description:** Override allot of data on the go for development testing.  
+> **Description:** Override allot of data on the go for development testing.      
 > **Values:** false | true
 
 2.
