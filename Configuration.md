@@ -26,6 +26,20 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 > **Description:** Arma Side where the AI should be on.  
 > **Values:** [Arma Wiki](https://community.bistudio.com/wiki/Side)
 
+3.
+> ```sqf
+> ZCP_CONFIG_AI_soldierClass = 'O_G_Soldier_F';    
+> ```
+> **Description:** Arma model class for the soliers. Must be same as the side he is on!   
+> **Values:** string of excisting model. ( Don't change it if you don't know why).  
+
+4.
+> ```sqf
+> ZCP_CONFIG_MaxRandomAIMoney = 100;
+> ```
+> **Description:** Amount of poptabs between 0 and this number to put on the AI bodies.    
+> **Values:** 0 | 1 | .. | 100 | ..
+
 #### All configs
 1.
 > ```sqf
