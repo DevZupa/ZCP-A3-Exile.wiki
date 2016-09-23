@@ -23,7 +23,7 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 > ```sqf
 > ZCP_CONFIG_AI_side = east; // The side where the AI is on.  
 > ```
-> **Description:** Arma Side where the AI should be on.
+> **Description:** Arma Side where the AI should be on.  
 > **Values:** [Arma Wiki](https://community.bistudio.com/wiki/Side)
 
 #### All configs
