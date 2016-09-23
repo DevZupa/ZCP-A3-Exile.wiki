@@ -14,7 +14,7 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 
 1.
 > ```sqf
-> ZCP_CONFIG_TerritoryDistance = 500;  // Distance from territories. ( 0 to disable )  
+> ZCP_CONFIG_TerritoryDistance = 500;    
 > ```
 > **Description:** Meters to allow spawning ZCP from territories.     
 > **Values:** 0 | 1 | 2 | .. | 100 | ...
@@ -39,6 +39,49 @@ Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_cod
 > ```
 > **Description:** Amount of poptabs between 0 and this number to put on the AI bodies.    
 > **Values:** 0 | 1 | .. | 100 | ..
+
+5.
+> ```sqf
+> ZCP_CONFIG_UseCityName = true; 
+> ```
+> **Description:** Use 'City name' CP for maker naming instead of the one defined in mission configs.   
+> **Values:** 0 | 1 | .. | 100 | ..
+
+6.
+> ```sqf
+> ZCP_CONFIG_CityDistanceToPlayer = 100;    
+> ```
+> **Description:**  Distance in meter for the town to be from a player ( From center town )    
+> **Values:** 0 | 1 | .. | 100 | ..
+
+7.
+> ```sqf
+> ZCP_CONFIG_CityDistanceToTrader = 500;   
+> ```
+> **Description:**  Distance for the town to be from a trader ( From center town )  
+> **Values:** 0 | 1 | .. | 100 | ..
+
+8.
+> ```sqf
+> ZCP_CONFIG_CityDistanceToSpawn = 500;   
+> ```
+> **Description:**  Distance for the town to be from a spawnpoint ( From center town )  
+> **Values:** 0 | 1 | .. | 100 | ..
+
+9.
+> ```sqf
+> ZCP_CONFIG_CityDistanceToTerritory = 100;   
+> ```
+> **Description:**  Distance for the town to be from territories ( From center town )  
+> **Values:** 0 | 1 | .. | 100 | ..
+
+10.
+> ```sqf
+> ZCP_CONFIG_CityDistanceToAI = 100;   
+> ```
+> **Description:**  Distance for the town to be from other AI missions, patrols .. ( From center town )  
+> **Values:** 0 | 1 | .. | 100 | ..  
+
 
 #### All configs
 1.
