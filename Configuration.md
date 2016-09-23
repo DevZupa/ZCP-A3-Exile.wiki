@@ -10,6 +10,23 @@
 
 Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_code/a3_zcp_exile/fn_config.sqf)
 
+#### New configs in 3.1
+
+1.
+> ```sqf
+> ZCP_CONFIG_TerritoryDistance = 500;  // Distance from territories. ( 0 to disable )  
+> ```
+> **Description:** Meters to allow spawning ZCP from territories  
+> **Values:** 0 | 1 | 2 | .. | 100 | ...
+
+2.
+> ```sqf
+> ZCP_CONFIG_AI_side = east; // The side where the AI is on.  
+> ```
+> **Description:** Arma Side where the AI should be on.
+> **Values:** [Arma Wiki](https://community.bistudio.com/wiki/Side)
+
+#### All configs
 1.
 > ```sqf
 > ZCP_dev = false;
