@@ -488,7 +488,12 @@ These configs are located in file: `fn_mission.sqf`
  		1, // Minimum amount of launchers for starting AI (19)
          2, // Maximum amount of launchers for starting AI (20)
          1, // Minimum amount of launchers for Wave AI (21)
-         1  // Maximum amount of launchers for Wave AI (22)
+         1,  // Maximum amount of launchers for Wave AI (22)
+	["moderate","random","AWARE", "YELLOW"], // Defender AI difficulty (23)
+	 ["moderate","random","AWARE", "YELLOW"], // Wave AI difficulty (24)
+	false, // spawn rewards in the air after the mission, false -> prespawn them on the ground empty and fill them on completion. ( Boxes and Vechicles only ). (25)
+	true, // City mode. -> Takes a city/village from the map as cappoint and places a flag in the center ( No base file needed ). This ignores the position configs. (26)
+	true // Allow spawning of extra objects in the town if sqf file(s) is/are provided. (27)
  	]
  ```
 **Description:** Mission entity. These defines the mission its configurations.    
