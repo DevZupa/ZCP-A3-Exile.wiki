@@ -438,7 +438,7 @@ ZCP_DistanceFromBaseObjects = 100;
 
 ##Mission config
 
-These configs are located in file: `fn_mission.sqf`
+These configs are located in file: [fn_mission.sqf](https://github.com/DevZupa/ZCP-A3-Exile/blob/master/server_addon_code/a3_zcp_exile/fn_cities.sqf)
 
  ```sqf
  [
@@ -716,7 +716,7 @@ case "altis":
 
 ##Translation config
 
-These configs are located in file: `fn_translations.sqf`
+These configs are located in file: [fn_translations.sqf](https://github.com/DevZupa/ZCP-A3-Exile/blob/master/server_addon_code/a3_zcp_exile/fn_cities.sqf)
 
 >```sqf
 [ // ['original','original in your language'] the %1 %2 and so on are Variables!
@@ -746,7 +746,7 @@ These configs are located in file: `fn_translations.sqf`
 
 ##Cities config
 
-These configs are located in file: `fn_cities.sqf`
+These configs are located in file: [fn_cities.sqf](https://github.com/DevZupa/ZCP-A3-Exile/blob/master/server_addon_code/a3_zcp_exile/fn_cities.sqf)
 
 >```sqf
 _cities = [
@@ -757,3 +757,5 @@ _cities = [
 > **Description:** List of villages/cities to choose from if a cappoint is in citymode.   
 > **Value:** [ location, capradius in meter, the name for the cappoint, (optional) list of bases that can be spawned in that city.   
 > **CityBase:** These files must be located in the `city` folder. This file must handle the spawning itself and needs to return an array with all the spawned objects ( to delete afterwards ). Examples are in the city folder!
+
+If your map is no in the list, you need to add it. Make an extra case like the others. It's pretty straight forward.
