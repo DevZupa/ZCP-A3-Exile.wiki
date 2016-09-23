@@ -1,10 +1,10 @@
 #ZCP for Exile wiki
 
-![Arma 1.62](https://img.shields.io/badge/Arma-1.62-blue.svg) ![Exile 1.0.0 Potato](https://img.shields.io/badge/Exile-1.0.0%20Potato-C72651.svg) ![ZCP](https://img.shields.io/badge/ZCP-3.1-009E71.svg) ![ZCP Build](https://img.shields.io/badge/build-passing-brightgreen.svg)  
+![Arma 1.62](https://img.shields.io/badge/Arma-1.62-blue.svg) ![Exile 1.0.2 Kohlrabi](https://img.shields.io/badge/Exile-1.0.2%20Kohlrabi-C72651.svg) ![ZCP](https://img.shields.io/badge/ZCP-3.1-009E71.svg) ![ZCP Build](https://img.shields.io/badge/build-passing-brightgreen.svg)  
 
 ### Zupa's Capture Points
 > Latest version: 3.1  
-> Latest update: 22 - 09 - 2016  
+> Latest update: 23 - 09 - 2016  
 > [Changelog](Changelog)
 
 ##Table of content
