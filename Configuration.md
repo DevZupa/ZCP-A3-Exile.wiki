@@ -709,13 +709,13 @@ These configs are located in file: [fn_mission.sqf](https://github.com/DevZupa/Z
 >  **Value:** Array used for AI Wave difficulty.   
 
 26.   
->   spawn rewards in the air after the mission,
+>  Spawn method of rewards
 >  ```sqf
 >  false,
 >  ```
 >  **Value:** true|false   
->  **true:** spawn rewards in the air after the mission  
->  **false:** prespawn them on the ground empty and fill them on completion.  
+>  **true:** prespawn them on the ground empty and fill them on completion.   
+>  **false:** spawn rewards in the air after the mission       
 
 27.   
 >  // City mode. -> Takes a city/village from the map as cappoint and places a flag in the center ( No base file needed ). This ignores the position configs. 
