@@ -6,7 +6,7 @@
 * [Translation configs](#translation-config)  
 * [Cities configs](#cities-config)  
 
-##Config file
+## Config file
 
 Following configs can be found @ [fn_config.sqf](../blob/master/server_addon_code/a3_zcp_exile/fn_config.sqf)
 
@@ -436,7 +436,7 @@ ZCP_DistanceFromBaseObjects = 100;
 
 
 
-##Mission config
+## Mission config
 
 These configs are located in file: [fn_mission.sqf](https://github.com/DevZupa/ZCP-A3-Exile/blob/master/server_addon_code/a3_zcp_exile/fn_cities.sqf)
 
@@ -646,19 +646,19 @@ These configs are located in file: [fn_mission.sqf](https://github.com/DevZupa/Z
 >  List of Waves to attack the cappoint if 18 is TRUE. ( Needs DMS or FUMS ).
 >  ```sqf
 >  [ 
-     [ Wave 1 ],
-     [ Wave 2 ]
-]
+>     [ Wave 1 ],
+>     [ Wave 2 ]
+> ]
 >  ```
 >  Where the wave data would be an array:
 >  ```sqf
-[
-	15, // percentage of the cap time to start attack (50 = 50% of the total captime)
-	3, // Amount of AI units in a group
-	2, // Amount of AI groups
-	200, // distance in meter form ZCP for the ai to spawn
-	true // false -> all groups from 1 random location, true -> all groups from their own random location
-]
+> [
+>	15, // percentage of the cap time to start attack (50 = 50% of the total captime)
+>	3, // Amount of AI units in a group
+>	2, // Amount of AI groups
+>	200, // distance in meter form ZCP for the ai to spawn
+>	true // false -> all groups from 1 random location, true -> all groups from their own random location
+> ]
 >  ```
 >  **Value 1:** Percentage of the captime when the wave should start. 15 = 15% of the captime.  
 >  **Value 2:** Amount of AI soldiers in a group.    
@@ -696,7 +696,7 @@ These configs are located in file: [fn_mission.sqf](https://github.com/DevZupa/Z
 
 
 
-##Map config
+## Map config
 
 **What to do if my missions spawn of map or act funky while using non normal Arma 3 maps.**
 
@@ -714,11 +714,11 @@ case "altis":
 * ZCP_MapCenterPos = [x,y] -> The coordinates of the center of the map
 * ZCP_MapRadius = radius from the center to the side of the map. Note: if there is alot of water on the side you can make this smaller.
 
-##Translation config
+## Translation config
 
 These configs are located in file: [fn_translations.sqf](https://github.com/DevZupa/ZCP-A3-Exile/blob/master/server_addon_code/a3_zcp_exile/fn_cities.sqf)
 
->```sqf
+```sqf
 [ // ['original','original in your language'] the %1 %2 and so on are Variables!
 	['%1 capbase set up. Capture for %2 min!' , '%1 capbase set up. Capture for %2 min!'], // ZCP Alpha capbase set up. Capture for 10 min!
 	['%2 is capping %1. %3min left!' , '%2 is capping %1. %3min left!'], // Zupa is capping ZCP alpha, 5min left.
@@ -740,11 +740,11 @@ These configs are located in file: [fn_translations.sqf](https://github.com/DevZ
 	['You received %1 poptabs.', 'You received %1 poptabs.'], //You received %1 poptabs. 17
 	['%1 is taken! Capture and hold for %2 min!', '%1 is taken! Capture and hold for %2 min!'] // %1 is taken! Capture and hold for %2 min! 18
 ]
->```
+```
 > **Description:** Translations list. Use this to change the text or to translate it into a different language. Only edit the right side.  
 > **Values:** ['default', 'translated']  
 
-##Cities config
+## Cities config
 
 These configs are located in file: [fn_cities.sqf](https://github.com/DevZupa/ZCP-A3-Exile/blob/master/server_addon_code/a3_zcp_exile/fn_cities.sqf)
 
