@@ -758,4 +758,4 @@ _cities = [
 > **Value:** [ location, capradius in meter, the name for the cappoint, (optional) list of bases that can be spawned in that city.   
 > **CityBase:** These files must be located in the `city` folder. This file must handle the spawning itself and needs to return an array with all the spawned objects ( to delete afterwards ). Examples are in the city folder!
 
-If your map is no in the list, you need to add it. Make an extra case like the others. It's pretty straight forward.
+If your map is not in the list, you need to add it. Make an extra case like the others. It's pretty straight forward.
