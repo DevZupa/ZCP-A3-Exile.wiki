@@ -694,6 +694,46 @@ These configs are located in file: [fn_mission.sqf](https://github.com/DevZupa/Z
 >  ```
 >  **Value:** Any number equal to or above 0
 
+24.   
+>  Defender AI difficulty.  
+>  ```sqf
+>  ["moderate","random","AWARE", "YELLOW"],
+>  ```
+>  **Value:** Array used for AI defender difficulty. 
+
+25.   
+>  Wave AI difficulty.    
+>  ```sqf
+>  ["moderate","random","AWARE", "YELLOW"],
+>  ```  
+>  **Value:** Array used for AI Wave difficulty.   
+
+26.   
+>   spawn rewards in the air after the mission,
+>  ```sqf
+>  false,
+>  ```
+>  **Value:** true|false   
+>  **true:** spawn rewards in the air after the mission  
+>  **false:** prespawn them on the ground empty and fill them on completion.  
+
+27.   
+>  // City mode. -> Takes a city/village from the map as cappoint and places a flag in the center ( No base file needed ). This ignores the position configs. 
+>  ```sqf
+>  true, 
+>  ```
+>  **Value:** true|false   
+>  **true:** This spawns always in cities  
+>  **false:** This is a normal mission  
+
+28.   
+>  // Allow spawning of extra objects in the town if sqf file(s) is/are provided.This ignores the position configs. 
+>  ```sqf
+>  true 
+>  ```
+>  **Value:** true|false   
+>  **true:** Spawns the provided base.  
+>  **false:** Only flag spawned.  
 
 
 ## Map config
